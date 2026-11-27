@@ -2,6 +2,10 @@
 
 This repository provides the supplementary figures and tables for peer review of *Acquisition-Related Domain Shift Between Solicited and Longitudinal Coughs in Acoustic Tuberculosis Classification*.
 
+## Research Code
+
+The [research code for this submission (`v1.0.0-submission`)](https://github.com/Jimmy-Unimelb/JBHI-TB-Cough-Code/tree/v1.0.0-submission) is available in the [JBHI-TB-Cough-Code repository](https://github.com/Jimmy-Unimelb/JBHI-TB-Cough-Code).
+
 ## Supplementary Figures
 
 Full figure set ([PDF](./Supplementary%20materials_Figure.pdf)).
