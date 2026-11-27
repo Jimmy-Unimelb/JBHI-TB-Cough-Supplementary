@@ -4,7 +4,7 @@ This repository provides the supplementary figures and tables for peer review of
 
 ## Supplementary Figures
 
-Full figure set ([PDF](./Supplementary%20materials_Figure.pdf) or [Word](./Supplementary%20materials_Figure.docx)).
+Full figure set ([PDF](./Supplementary%20materials_Figure.pdf)).
 
 | Figure | Description |
 | --- | --- |
